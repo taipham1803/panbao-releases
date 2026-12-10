@@ -46,11 +46,13 @@
 <h2>3. Microphone, speech and camera</h2>
 <ul>
 <li><b>Tone coach:</b> your recording is analysed on your device to draw your pitch and score your tones, then discarded. It is never uploaded.</li>
-<li><b>Voice lookup:</b> uses Apple's speech recognition. On devices that support it, recognition happens entirely on the device. Otherwise Apple may process the audio on its servers under <a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple's Privacy Policy</a>; the developer never receives it.</li>
+<li><b>Voice lookup and speaking tests (HSKK):</b> use Apple's speech recognition. On devices that support it, recognition happens entirely on the device. Otherwise Apple may process the audio on its servers under <a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple's Privacy Policy</a>; the developer never receives it.</li>
 <li><b>Camera and photos:</b> text in images is recognised on your device with Apple's Vision framework. Images are not uploaded or kept.</li>
 </ul>
 <h2>4. Panbao AI and translation</h2>
-<p>Panbao AI uses Apple's on-device foundation model. Your questions, lessons and chats are processed on your device and are not sent to the developer. Translation uses Apple's Translation framework with languages downloaded to your device.</p>
+<p>Panbao AI uses Apple's on-device foundation model. On devices without Apple Intelligence you can choose to download an open model (Qwen3 1.7B, about 1.1 GB) that also runs entirely on your device. Your questions, lessons and chats are processed on your device and are not sent to the developer. Translation uses Apple's Translation framework with languages downloaded to your device.</p>
+<h2>4a. Downloads</h2>
+<p>The app downloads content directly, without any account or identifier from us: new mock test packs from GitHub (github.com/taipham1803/panbao-releases), and, only if you tap “Download offline AI”, the AI model from Hugging Face (huggingface.co). Like any website, these services receive your IP address and device type when serving the file, under their own privacy policies (<a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub</a>, <a href="https://huggingface.co/privacy" rel="noopener">Hugging Face</a>). Nothing about your learning is sent.</p>
 <h2>5. Advertising (free version)</h2>
 <p>The free version shows ads from Google AdMob (Google Mobile Ads SDK): a banner on some screens, an occasional full-screen ad after a study session, and optional rewarded ads you choose to watch. Ads never appear during a test or while you write. AdMob may collect and use:</p>
 <ul><li>device identifiers, including the advertising identifier (IDFA) only if you allow it in Apple's App Tracking Transparency prompt;</li><li>coarse location derived from your IP address;</li><li>usage and diagnostic data, for serving and measuring ads, frequency capping and fraud prevention.</li></ul>
